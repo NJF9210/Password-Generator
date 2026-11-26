@@ -1,5 +1,0 @@
-What did I learn?
-
-Not placing null (\0) at the end of the string will let garbage become part of it.
-
-There are more characters beyond the ASCII table, like the accented letters, which are part of the Spanish language.
